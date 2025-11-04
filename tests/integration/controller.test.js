@@ -19,7 +19,7 @@ describe('Controller-Service Integration Tests', () => {
         controller = new Controller(service, mockView);
     });
     test('handleAddTodo should call service.addTodo and update the model', () => {
-        // TODO: Call the controller's handleAddTodo method with some test text.
+        // TODO: Call the controller's handleAddTodo method with some test text. 
         controller.handleAddTodo('Do the gym');
         // Then, get the list of todos directly from the service.
         toDoList = service.getTodos();
