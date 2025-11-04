@@ -16,12 +16,12 @@ test('End-to-end user workflow', async () => {
 
     const addButton = window.locator('#add-todo-btn');
     await addButton.click();
-
+ 
     // --- TODO: Task 2: Verify the todo item was added ---
     // 1. Locate the new todo item in the list. A good locator might be `window.locator('.todo-item')`.
     // 2. Assert that its text content contains the `taskText`.
     const toDoItem = window.locator('.todo-item', { hasText: taskText });
-    await expect(toDoItem).toContainText(taskText);
+    await expect(toDoItem).toContainText(taskText); 
 
     // --- TODO: Task 3: Mark the todo item as complete ---
     // 1. Find the checkbox within the new todo item.
