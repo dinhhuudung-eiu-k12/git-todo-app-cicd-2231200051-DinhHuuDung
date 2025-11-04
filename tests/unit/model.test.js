@@ -35,7 +35,7 @@ describe('TodoService Unit Tests', () => {
     test('should remove a todo', () => {
         // TODO: Add a todo.
         service.addTodo('Go to gym');
-        // Get its ID and call the removeTodo method.
+        // Get its ID and call the removeTodo method. 
         idTask = service.getTodos()[0].id;
         service.removeTodo(idTask);
         // Assert that the service's todos array is now empty (length of 0).
